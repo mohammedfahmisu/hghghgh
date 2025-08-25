@@ -1,0 +1,12 @@
+body {font-family: 'Tahoma', sans-serif; margin:0; background:#1e1e1e; color:#fff;}
+#login-screen {text-align:center; padding:50px;}
+#login-screen input {display:block; margin:10px auto; padding:10px; width:200px;}
+#login-screen button {padding:10px 20px; background:green; color:white; border:none; cursor:pointer;}
+.sidebar {width:200px; background:#111; height:100vh; position:fixed; top:0; right:0; padding-top:20px;}
+.sidebar h2 {text-align:center; color:#0f0;}
+.sidebar ul {list-style:none; padding:0;}
+.sidebar ul li {padding:15px; cursor:pointer; border-bottom:1px solid #333;}
+.sidebar ul li:hover {background:#333;}
+.content {margin-right:200px; padding:20px;}
+.tab {display:none;}
+.tab.active {display:block;}

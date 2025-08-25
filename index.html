@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MicroPOS - تسجيل الدخول</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-screen">
+    <h2>تسجيل الدخول</h2>
+    <input type="text" id="username" placeholder="اسم المستخدم">
+    <input type="password" id="password" placeholder="كلمة المرور">
+    <button onclick="login()">دخول</button>
+    <p id="login-error"></p>
+  </div>
+
+  <div id="app" style="display:none;">
+    <aside class="sidebar">
+      <h2>القائمة الرئيسية</h2>
+      <ul>
+        <li onclick="showTab('dashboard')">📊 الرئيسية</li>
+        <li onclick="showTab('suppliers')">🏢 الموردين</li>
+        <li onclick="showTab('customers')">👥 العملاء</li>
+        <li onclick="showTab('inventory')">📦 المخزون</li>
+        <li onclick="showTab('sales')">🧾 فواتير البيع</li>
+        <li onclick="showTab('purchases')">📑 فواتير الشراء</li>
+        <li onclick="showTab('expenses')">💸 المصروفات</li>
+        <li onclick="showTab('cash')">💰 الصندوق</li>
+        <li onclick="showTab('reports')">📈 التقارير</li>
+        <li onclick="showTab('settings')">⚙️ الإعدادات</li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <section id="dashboard" class="tab active"><h2>مرحباً بك في النظام</h2></section>
+      <section id="suppliers" class="tab"><h2>إدارة الموردين</h2></section>
+      <section id="customers" class="tab"><h2>إدارة العملاء</h2></section>
+      <section id="inventory" class="tab"><h2>إدارة المخزون</h2></section>
+      <section id="sales" class="tab"><h2>فواتير البيع</h2></section>
+      <section id="purchases" class="tab"><h2>فواتير الشراء</h2></section>
+      <section id="expenses" class="tab"><h2>المصروفات</h2></section>
+      <section id="cash" class="tab"><h2>الصندوق</h2></section>
+      <section id="reports" class="tab"><h2>التقارير</h2></section>
+      <section id="settings" class="tab"><h2>الإعدادات</h2></section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
